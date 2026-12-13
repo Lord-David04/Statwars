@@ -1,0 +1,25 @@
+# RStudio / R projekt fájlok
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+# *.Rproj (a statwars-donto.Rproj fájlt tudatosan követjük a közös munkakönyvtárhoz)
+
+# Office / PowerPoint ideiglenes fájlok
+~$*.xlsx
+~$*.docx
+~$*.pptx
+
+# Rendszerfájlok
+.DS_Store
+Thumbs.db
+
+# Kimeneti és nagy nyers adatfájlok (igény szerint kommentezd ki, ha az outputot is fel akarod tölteni)
+# output/abrak/*.png
+# output/abrak/*.svg
+# output/tablak/*.xlsx
+# output/ppt/*.pptx
+
+# Nagy méretű nyers adatok (>50 MB) elkerülése GitHubon:
+# adatok/*.csv
+# adatok/*.xlsx
